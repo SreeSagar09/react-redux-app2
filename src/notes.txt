@@ -1,0 +1,15 @@
+A program to show how to use useSelector, useDispatch hooks in react redux application:
+Programs:
+* CakeShopComponent.js
+* CakeActions.js
+* CakeActionTypes.js
+* CakeReducer.js
+* index.js
+* store.js
+* App.css
+* App.js
+* index.js
+Notes:
+* The 'useSelector' hook in React Redux is to extract and read data from the global Redux store state within a React functional component.
+* The 'useSelector' hook is replace the 'connect' higher order component.
+* The 'useDispatch' hook is used to send (dispatch) actions to the Redux store to trigger state updates.

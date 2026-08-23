@@ -1,0 +1,1 @@
+A program to show how to use useSelector, useDispatch hooks in react redux application:

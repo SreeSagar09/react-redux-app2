@@ -1,0 +1,4 @@
+.container-center {
+  display: grid;
+  justify-content: center; /* Horizontally center */
+}
